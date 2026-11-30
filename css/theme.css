@@ -577,14 +577,6 @@ code {
 }
 
 button.cta-button { border: 0; cursor: pointer; }
-button.cta-button:disabled,
-button.cta-button:disabled:hover {
-  opacity: 0.45;
-  cursor: not-allowed;
-  background: transparent;
-  color: var(--isa-blue-700) !important;
-  transform: none;
-}
 pre.bibtex {
   background: rgba(37, 99, 235, 0.06);
   border-left: 3px solid var(--isa-blue-700);
